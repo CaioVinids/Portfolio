@@ -10,12 +10,12 @@ interface ResumeModalProps {
 const RESUME_PAGES = [
   {
     pageNumber: 1,
-    imageSrc: '/assets/aistudio/curriculo_p01.png',
+    imageSrc: '/assets/aistudio/curriculo_v2_p01.png',
     alt: 'Currículo Caio Vinicius dos Santos - Página 1 de 2',
   },
   {
     pageNumber: 2,
-    imageSrc: '/assets/aistudio/curriculo_p02.png',
+    imageSrc: '/assets/aistudio/curriculo_v2_p02.png',
     alt: 'Currículo Caio Vinicius dos Santos - Página 2 de 2',
   },
 ];
